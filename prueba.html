@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página principal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f5f8;
+      color: #222;
+      line-height: 1.5;
+    }
+    header {
+      background: #6b7c93;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    nav {
+      background: #4f6274;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    main {
+      width: 90%;
+      margin: auto;
+      padding: 20px 0;
+    }
+    section {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    h1, h2, h3 {
+      color: #6b7c93;
+    }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .card {
+      flex: 1;
+      min-width: 220px;
+      background: #e7ebf0;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      background: #6b7c93;
+      color: white;
+      padding: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Academia de Capacitación</h1>
+    <p>Aprende, mejora tus habilidades y avanza en tu carrera.</p>
+  </header>
+
+  <nav>
+    <a href="prueba.html">Página principal</a>
+    <a href="#inicio">Inicio</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Somos una academia dedicada a ofrecer teoría, clases prácticas y fáciles de entender para estudiantes de todas las edades.</p>
+    </section>
+
+    <section id="cursos">
+      <h2>Nuestros cursos</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="informatica.html" style="color: #0f4c81; text-decoration: none;">Informática</a></h3>
+          <p>Aprende conceptos básicos de computación, herramientas digitales y uso responsable de la tecnología.</p>
+        </div>
+        <div class="card">
+          <h3><a href="robotica.html" style="color: #0f4c81; text-decoration: none;">Robótica</a></h3>
+          <p>Explora los fundamentos de la robótica y descubre cómo funcionan los sistemas automáticos.</p>
+        </div>
+        <div class="card">
+          <h3><a href="Mecanicageneral.html" style="color: #0f4c81; text-decoration: none;">Mecánica General</a></h3>
+          <p>Comprende principios fundamentales como fuerza, movimiento, trabajo y energía.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Teléfono: 555-1234</p>
+      <p>Correo: contacto@academia.com</p>
+      <p>Dirección: Calle Principal 123, Ciudad Educativa</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Academia de Capacitación. Todos los derechos reservados.
+  </footer>
+</body>
+</html>

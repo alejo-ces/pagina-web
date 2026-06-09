@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Materia de Informática</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f3f7fb;
+      color: #223;
+      line-height: 1.5;
+    }
+    header {
+      background: #0f4c81;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    nav {
+      background: #09355d;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    main {
+      width: 90%;
+      margin: auto;
+      padding: 20px 0;
+    }
+    section {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h1, h2, h3 {
+      color: #0f4c81;
+    }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .card {
+      flex: 1;
+      min-width: 220px;
+      background: #edf4fb;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      background: #0f4c81;
+      color: white;
+      padding: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Materia de Informática</h1>
+    <p>Aprende los fundamentos de la tecnología y la computación.</p>
+  </header>
+
+  <nav>
+    <a href="prueba.html">Página principal</a>
+    <a href="#inicio">Inicio</a>
+    <a href="#temas">Temas</a>
+    <a href="#actividades">Actividades</a>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>¿Qué es la informática?</h2>
+      <p>La informática es la ciencia que estudia el uso de la computadora y las herramientas digitales para resolver problemas y crear soluciones.</p>
+    </section>
+
+    <section id="temas">
+      <h2>Temas principales</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="Hardware.html" style="color: #0f4c81; text-decoration: none;">Hardware</a></h3>
+          <p>Partes físicas de una computadora como teclado, mouse y monitor.</p>
+        </div>
+        <div class="card">
+          <h3><a href="Software.html" style="color: #0f4c81; text-decoration: none;">Software</a></h3>
+          <p>Programas y sistemas que hacen funcionar la computadora.</p>
+        </div>
+        <div class="card">
+          <h3>Internet</h3>
+          <p>Uso seguro y responsable de la red para buscar información y comunicarse.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="actividades">
+      <h2>Actividades</h2>
+      <ul>
+        <li>Identificar partes del computador.</li>
+        <li>Crear documentos simples en Word.</li>
+        <li>Buscar información en Internet con seguridad.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Materia de Informática
+  </footer>
+</body>
+</html>
